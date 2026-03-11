@@ -5,17 +5,18 @@ const cards = [
     title: "Address Lookup",
     description: "Search, reverse geocode, and validate delivery addresses.",
     href: "/address-lookup",
-    accent: "from-emerald-200/60 to-white"
+    accent: "from-emerald-200/60 to-white",
   },
   {
     title: "Live Tracking",
     description: "Watch delivery agents move in real time with Socket.IO.",
     href: "/live-tracking",
-    accent: "from-amber-200/60 to-white"
-  }
+    accent: "from-amber-200/60 to-white",
+  },
 ];
 
 export default function HomePage() {
+  console.log("Rendering HomePage");
   return (
     <section className="space-y-10">
       <div className="max-w-2xl space-y-3">
@@ -24,8 +25,8 @@ export default function HomePage() {
           Delivery intelligence for every dispatch.
         </h2>
         <p className="text-base text-ink/70">
-          Choose a workflow below to look up precise addresses or follow delivery
-          agents on a live map.
+          Choose a workflow below to look up precise addresses or follow
+          delivery agents on a live map.
         </p>
       </div>
 
@@ -51,5 +52,3 @@ export default function HomePage() {
     </section>
   );
 }
-
-
