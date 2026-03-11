@@ -1,0 +1,44 @@
+﻿@import "leaflet/dist/leaflet.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-mist text-ink antialiased;
+  background-image: radial-gradient(circle at top, rgba(36, 180, 126, 0.08), transparent 45%),
+    radial-gradient(circle at 20% 20%, rgba(255, 204, 102, 0.12), transparent 40%);
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-4 pb-16;
+}
+
+.card {
+  @apply rounded-2xl bg-white/90 p-6 shadow-soft backdrop-blur;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition;
+}
+
+.btn-primary {
+  @apply bg-ink text-white hover:bg-black;
+}
+
+.btn-outline {
+  @apply border border-ink/15 bg-white text-ink hover:border-ink/30;
+}
+
+.badge {
+  @apply rounded-full bg-ink/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-ink/70;
+}
+
+.input {
+  @apply w-full rounded-xl border border-ink/10 bg-white px-4 py-2 text-sm shadow-sm focus:border-ink/30 focus:outline-none focus:ring-2 focus:ring-ink/10;
+}
+
+
